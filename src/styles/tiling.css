@@ -2,7 +2,6 @@
     flex-grow: 1;
     flex-shrink: 1;
     flex-basis: 1;
-    border: solid 2px var(--green-fg-dim);
     display: none;
     animation-name: remove;
     animation-duration: 0.5s;
@@ -10,7 +9,7 @@
     overflow: hidden;
     min-height: 0;
     position: relative;
-    background-color: var(--surface0-70);
+    background-color: var(--root-70);
     transition: 0.25s linear;
     opacity: 0.5;
     padding: 1lh 2ch;

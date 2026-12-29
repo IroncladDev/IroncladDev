@@ -1,6 +1,5 @@
 ---
 import Keyboard from '@/components/Keyboard.astro'
-import Waybar from '@/components/Waybar.astro'
 
 import '@/styles/global.css'
 import '@/styles/tiling.css'
@@ -71,14 +70,12 @@ const description =
 
             #screen {
                 position: absolute;
-                padding: 1lh 2ch;
                 inset: 0;
                 overflow: hidden;
                 display: flex;
                 flex-grow: 1;
                 flex-shrink: 0;
                 flex-basis: 0;
-                gap: 1lh 2ch;
             }
 
             @media (max-width: 480px) {
@@ -94,7 +91,6 @@ const description =
             <Keyboard />
         </div>
         <column id="screen">
-            <Waybar />
             <column id="tiles-container">
                 <div id="tiles">
                     <slot />

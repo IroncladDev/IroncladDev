@@ -4,7 +4,6 @@
 @import '@webtui/css/utils/box.css';
 @import '@webtui/css/components/button.css';
 @import '@webtui/css/components/typography.css';
-@import '@webtui/css/components/badge.css';
 @import '@webtui/css/components/separator.css';
 @import '@webtui/css/components/spinner.css';
 @import '@webtui/css/components/mark.css';
@@ -36,6 +35,8 @@
     :root {
         --surface0-70: #1f1d2dbb;
         --surface0-85: #1f1d2dee;
+        --root-70: #14131ebb;
+        --root-85: #14131eee;
 
         --font-size: 18px;
         --line-height: 1.4;
@@ -117,28 +118,6 @@
             --spinner-chars: '█ █';
             --spinner-steps: 3;
             --spinner-duration: 1.5s;
-        }
-    }
-
-    [is-='badge'] {
-        &[variant-='green-fg'] {
-            --badge-color: var(--green-fg);
-            --badge-text: var(--root);
-        }
-
-        &[variant-='blue-bg'] {
-            --badge-color: var(--blue-bg);
-            --badge-text: var(--blue-fg);
-        }
-
-        &[variant-='green-bg'] {
-            --badge-color: var(--green-bg);
-            --badge-text: var(--green-fg);
-        }
-
-        &[variant-='purple-bg'] {
-            --badge-color: var(--purple-bg);
-            --badge-text: var(--purple-fg);
         }
     }
 
